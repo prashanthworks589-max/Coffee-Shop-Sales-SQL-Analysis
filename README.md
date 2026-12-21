@@ -22,10 +22,9 @@ Drawing from my operational experience in quick-service retail (Starbucks & McDo
 ![Top Products per Store](Screenshot%202026-12-21%20152128.png)
 
 ### 2. Peak Rush Hours Analysis
-![Peak Rush Hours](Screenshot%202026-12-21%20152222.png)
+![Peak Rush Hours](Screenshot%202026-12-21%20155818.png)
 
 ### 3. Month-over-Month (MoM) Revenue Growth Rate
-![Month over Month Growth](Screenshot%202026-12-21%20152309.png)
-
+![Month over Month Growth](Screenshot%202026-12-21%20155900.png)
 ## 📂 Repository Contents
 * `coffee_shop_sales_analysis.SQl` — Complete SQL script containing all 8 business queries.
